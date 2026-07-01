@@ -1,0 +1,15 @@
+# Data — НЕ в git. Живёт в D:\data\brain-viz\ (см. README)
+my-brain-models/
+*.stl
+*.nii
+*.nii.gz
+*.mgz
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
