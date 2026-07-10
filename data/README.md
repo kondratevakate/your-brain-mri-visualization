@@ -34,5 +34,8 @@ The author's brain and HCP tracts are distributed as **compressed** assets:
 - **NEVER commit a raw whole-head T1** — it can be used to reconstruct a face.
   Deface first (`mri_deface` / `pydeface`), and prefer committing only **label
   volumes** (`aparc+aseg`) or **surface meshes**, which carry no facial geometry.
-- Label volumes and cortical/subcortical meshes are safe to share.
+- Label volumes and cortical/subcortical brain meshes are appropriate for this
+  repo when they contain no skin, skull, or facial surface geometry.
+- Face/avatar, skin, skull, or whole-head reconstruction assets are out of scope
+  here even if they are useful in adjacent projects.
 - See the repository root `README.md` "Privacy first" note.

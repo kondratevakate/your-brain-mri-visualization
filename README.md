@@ -10,6 +10,14 @@ Turn your own brain MRI into 3D models you can spin around (or 3D-print) in
 > Never commit a raw whole-head T1 (it can be used to reconstruct a face); deface
 > first with `mri_deface` / `pydeface`.
 
+## Scope
+
+This repository is for **brain-only** MRI visualization, segmentation QC,
+rendering, reports, and printable brain models. It intentionally does not host
+face/avatar reconstruction, skin/skull surface extraction, or face-age pipelines.
+Those workflows use identifiable anatomy and belong in a separate project with
+explicit consent, privacy, and data-governance rules.
+
 ## How to use — 3 steps
 
 1. **Segment** your T1 → `scripts/run_synthseg.sh` (or `run_fastsurfer.sh`)

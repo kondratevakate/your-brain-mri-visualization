@@ -19,13 +19,17 @@ people to do that are very welcome.
 1. **No personal/identifiable data in git.** Surface meshes only — never commit a
    raw, un-defaced T1 (a whole-head volume can be used to reconstruct a face).
    Never commit a FreeSurfer `license.txt` or any credentials.
-2. **No hard-coded absolute paths.** Scripts take inputs via arguments and the
+2. **Keep this repo brain-only.** Do not add face/avatar reconstruction, skin or
+   skull surface extraction, face-age models, or identifiable head renders here.
+   Put those workflows in a separate project with explicit consent and privacy
+   documentation.
+3. **No hard-coded absolute paths.** Scripts take inputs via arguments and the
    `DATA` / `FS_LICENSE_FILE` environment variables, so they run on any machine.
-3. **Large binaries go to Releases, not git.** `.stl` and other big meshes are
+4. **Large binaries go to Releases, not git.** `.stl` and other big meshes are
    attached to a GitHub Release; `*.stl` is gitignored. Keep the git tree small.
-4. **Keep scripts in `scripts/`.** The repo root stays readable — code lives in
+5. **Keep scripts in `scripts/`.** The repo root stays readable — code lives in
    `scripts/`, example inputs in `example_data/`, rendered images in `gallery/`.
-5. **Test before you push.** Shell scripts should pass `bash -n`; Python should
+6. **Test before you push.** Shell scripts should pass `bash -n`; Python should
    pass `python -c "import ast,sys; ast.parse(open(sys.argv[1]).read())"` and,
    where possible, a quick run on the `example_data/` data.
 
